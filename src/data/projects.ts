@@ -113,11 +113,11 @@ export const work: Project[] = [
     facts: [['course', 'optics, IIT Indore'], ['team', 'five']],
     video: 'wind-tunnel', page: true },
 
-  { id: 'mms', year: 'aug 2025 –', title: 'machine management system', line: 'RFID access control for lab machines',
-    say: 'tap a card to switch on a lab machine. it runs five machines in the tinkerers’ lab.',
-    body: 'access control across five lab machines: ESP32 + MFRC522 RFID nodes with relay actuation, an automated card dispenser, a raspberry pi 5 issuing station, and a firebase backend with a live dashboard.',
-    note: 'project lead, team of two. running in the tinkerers’ lab, IIT Indore. IITISoC gold (robotics) and the grand innovation & best maker awards at IAMS 2025. patent in progress.',
-    facts: [['role', 'project lead'], ['team', 'two'], ['status', 'in daily use · patent in progress'], ['awards', 'IITISoC gold · IAMS 2025 best maker']],
+  { id: 'mms', year: 'aug 2025 –', title: 'unirig', line: 'the system that runs a shared machine lab',
+    say: 'a card switches a lab machine on. the box on the machine records the session and answers questions about how to use it.',
+    body: 'the current device, SessionBox One, sits between a machine and the wall socket: a custom ESP32-S3 board with RFID, a relay, energy metering and a 16 A socket, and a touchscreen trainer that answers spoken questions from the machine’s manual, in english or hindi.',
+    note: 'my company, Unirig Technologies, incorporated oct 2026. the first version, TLMMS (team of two), was used by about 30 students in the tinkerers’ lab, IIT Indore, for about two months in 2025. SessionBox One is a prototype; its first deployment, on five machines in the same lab, is planned for january 2027. IITISoC gold (robotics) and the grand innovation & best maker awards at IAMS 2025, both for the first version.',
+    facts: [['role', 'founder, Unirig Technologies'], ['status', 'prototype · first deployment planned jan 2027'], ['first version', 'TLMMS, 2025 · team of two'], ['awards', 'IITISoC gold · IAMS 2025 best maker']],
     video: 'mms', extras: ['iams-award.jpg', 'iitisoc-award.jpg'], page: true },
 
   { id: 'esp32-flight-controller', year: 'may–aug 2025', title: 'custom esp32 flight controller', line: 'STARC lab',
