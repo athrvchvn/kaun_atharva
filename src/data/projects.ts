@@ -66,7 +66,7 @@ export const work: Project[] = [
   { id: 'teng-condition-monitoring', year: '2025–26', title: 'self-powered fault detection', line: 'TENG sensing + STL–CNN–LSTM',
     say: 'self-powered sensors that listen to a machine and notice when something is going wrong.',
     body: 'fault detection for rotating machinery using triboelectric nanogenerators as self-powered vibration sensors, streamed over an ESP32-C3. STL decomposition across seven fault classes, a 1D-CNN for features and an LSTM over time reach 98.57% accuracy — ahead of oscilloscope (97.31%) and accelerometer (95.83%) baselines.',
-    note: 'instrumentation & control lab, IIT Indore, under prof. i.a. palani.',
+    note: 'instrumentation & control lab, IIT Indore, under prof. i.a. palani. the work led to a paper i presented as an oral talk at COPEN 14, dec 2026.',
     facts: [['where', 'instrumentation & control lab, IIT Indore'], ['supervisor', 'prof. i.a. palani'], ['accuracy', '98.57% across 7 fault classes']],
     video: 'teng-condition-monitoring', page: true },
 
@@ -86,9 +86,9 @@ export const work: Project[] = [
 
   { id: 'cement-3d-printer', year: 'jan–may 2026', title: 'cement 3d printer', line: 'large-format, cartesian',
     say: 'a 3d printer a metre wide that prints with cement.',
-    body: '1000 × 1000 × 600 mm build volume. SFU1605 ball-screw X/Y, C-beam Z, hopper-auger extrusion, NEMA 23 steppers, arduino mega + RAMPS 1.4. sourcing, fusion 360 CAD and integration, end to end.',
-    note: 'sold to, and now in use in, a research lab.',
-    facts: [['role', 'design & assembly lead'], ['build volume', '1000 × 1000 × 600 mm'], ['status', 'sold · in use in a research lab']],
+    body: '1000 × 1000 × 600 mm build volume. SFU1605 ball-screw X/Y, C-beam Z, hopper-auger extrusion, NEMA 23 steppers, arduino mega + RAMPS 1.4. fusion 360 CAD, sourcing and integration done in-house, no kit.',
+    note: 'built with rajat vishwakarma and hrishikesh jawale. sold to, and now in use in, a research lab.',
+    facts: [['role', 'design & assembly lead'], ['with', 'rajat vishwakarma · hrishikesh jawale'], ['build volume', '1000 × 1000 × 600 mm'], ['status', 'sold · in use in a research lab']],
     video: 'cement-3d-printer', page: true },
 
   { id: 'ball-balancing-bot', year: '2026', title: 'ball balancing bot', line: 'a stewart platform that will not let a ball fall off',
@@ -145,7 +145,7 @@ export const work: Project[] = [
   { id: 'morphobot', year: '2025', title: 'morphobot', line: 'a drone that lands and drives away',
     quote: 'flying is expensive. if the ground is drivable, don’t fly.',
     say: 'a drone that lands, folds its arms down and drives away on them.',
-    body: 'a vehicle that flies to a site, lands, folds its rotor arms down and drives on the rotor guards as wheels — then reaches into rubble with a 4-axis arm actuated by shape memory alloy and steered by hand gestures. built for disaster response.',
+    body: 'a vehicle that flies to a site, lands, folds its rotor arms down and drives on the rotor guards as wheels — then reaches into rubble with a 4-axis servo arm and a gripper actuated by shape memory alloy, steered by hand gestures. built for disaster response.',
     note: 'two prototypes. mechatronics & instrumentation lab, IIT Indore, under prof. i.a. palani. with soham mondal and tejal uplenchwar.',
     facts: [['where', 'mechatronics lab, IIT Indore'], ['with', 'soham mondal · tejal uplenchwar'], ['prototypes', 'two']],
     video: 'morphobot', extras: ['morphobot-1.jpg', 'morphobot-2.jpg'], badVideo: true, page: true },

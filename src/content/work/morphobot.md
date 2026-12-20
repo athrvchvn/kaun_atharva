@@ -16,10 +16,10 @@ machine.
 prop-guards become the wheels — the same appendages, repurposed, driven by geared DC motors
 through a gear train. Two 60 kg·cm servos handle the transition.
 
-**Then it reaches.** A 4-axis arm actuated by **shape memory alloy** — three SMA springs in
-parallel, 5 V, 2.17 A — with a gripper, steered by hand gestures through a vision pipeline. SMA
-was chosen because a disaster arm has to be light, and conventional actuators at that scale are
-mostly mass.
+**Then it reaches.** A 4-axis servo arm with a three-finger gripper actuated by **shape memory
+alloy** — three SMA springs in parallel, 5 V, 2.17 A — steered by hand gestures through a vision
+pipeline. SMA was chosen for the gripper because a disaster arm has to be light, and conventional
+actuators at that scale are mostly mass.
 
 The mission it was designed around: fly over a collapse scanning for signs of life, land, drive
 through rubble and gaps too tight or unstable to fly in, and retrieve small objects — a water
@@ -49,7 +49,7 @@ than hiding.
 
 The multi-modal morphing concept follows published work on appendage repurposing for locomotion
 plasticity (Sihite et al., *Nature Communications*, 2023). This is an implementation of that idea
-with an SMA manipulator added, not a claim to have invented it.
+with a manipulator added (servo arm, SMA gripper), not a claim to have invented it.
 
 Built with **Soham Mondal** and **Tejal Uplenchwar** under **Prof. I.A. Palani**, Mechatronics and
 Instrumentation Lab, IIT Indore.

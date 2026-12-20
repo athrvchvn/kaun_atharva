@@ -33,3 +33,8 @@ The self-powered sensor didn't just match the powered one. It did better.
 ## Where
 
 Instrumentation & Control Lab, IIT Indore, under Prof. I.A. Palani.
+
+The work led to a paper, *"Realization of Digital Twin using Triboelectric Nanogenerator based
+Machine Skin for Machines"* (second author, equal contribution), which I presented as an oral
+talk at **COPEN 14**, the International Conference on Precision, Meso, Micro and Nano Engineering,
+in December 2026.

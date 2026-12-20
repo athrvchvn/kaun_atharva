@@ -2,7 +2,8 @@
 
 A large-format cartesian 3D printer that extrudes cement. Build volume **1000 × 1000 × 600 mm**.
 
-Designed, sourced, assembled and integrated end to end.
+Designed, sourced, assembled and integrated end to end, with **Rajat Vishwakarma** and
+**Hrishikesh Jawale**.
 
 ## How it is built
 

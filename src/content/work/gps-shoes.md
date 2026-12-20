@@ -53,5 +53,5 @@ The project was a three-year DRDO/ARDB-funded effort (August 2021 to August 2024
 **Prof. I.A. Palani**, built by the lab's researchers — Anshu Sahu, Arpit Singh, Diksha Jaurker,
 Rajat Vishwakarma and others. The texturing work and the delivered boots are theirs.
 
-I joined the lab in **March 2025**, in my first year, and my work was the impedance-matching and
-rectification circuit described above. It was the first thing I worked on in that lab.
+My first project in the lab, starting in **March 2025** in my first year, was the impedance-matching
+and rectification circuit described above.

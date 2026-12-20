@@ -14,7 +14,7 @@ An autonomous mobile robot that drives warehouse aisles and scans racking from f
   aisle.
 - **Four-channel ultrasonic dynamic obstacle avoidance**, because a warehouse contains people and
   people move.
-- Accuracy: **±7 cm horizontal, ±0.02 cm vertical.**
+- Horizontal positioning accuracy: **±7 cm**.
 
 ## The scanning mechanism
 
@@ -26,10 +26,6 @@ The part that made it work was mechanical, not computational.
 - **LoRa wireless emergency stop** with **under 200 ms latency**. A machine that moves around
   people needs a stop that works when Wi-Fi does not.
 - **Hot-swappable 6S LiPo BMS**, so the robot does not stop working to charge.
-
-The vertical accuracy figure is the one worth reading twice: ±0.02 cm on the Z-axis is what makes
-QR detection reliable at 1800 mm, and it came from the belt drive and frame stiffness rather than
-from the software.
 
 <figure class="vid">
   <video src="/media/projects/eternal-alt.mp4" poster="/media/projects/eternal-alt.jpg" controls playsinline preload="none" muted loop aria-label="Eternal scanning a rack face"></video>
