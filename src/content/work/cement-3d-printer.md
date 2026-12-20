@@ -16,6 +16,9 @@ Designed, sourced, assembled and integrated end to end, with **Rajat Vishwakarma
 - **Arduino Mega with RAMPS 1.4** for motion control.
 - Full CAD in **Fusion 360**, with component sourcing done directly rather than through a kit.
 
+The photos above are from the build: the frame going together in April 2026, and the frame with its
+axes in June. The animation at the end of this page is the CAD model.
+
 The hard part of a cement printer is not motion, it is material. Cement does not behave like
 filament: it has a working window, it settles, and it will happily set inside the path it is
 travelling through if the machine stops for long. Everything about the extrusion geometry is

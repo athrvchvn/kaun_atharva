@@ -89,7 +89,9 @@ export const work: Project[] = [
     body: '1000 × 1000 × 600 mm build volume. SFU1605 ball-screw X/Y, C-beam Z, hopper-auger extrusion, NEMA 23 steppers, arduino mega + RAMPS 1.4. fusion 360 CAD, sourcing and integration done in-house, no kit.',
     note: 'built with rajat vishwakarma and hrishikesh jawale. sold to, and now in use in, a research lab.',
     facts: [['role', 'design & assembly lead'], ['with', 'rajat vishwakarma · hrishikesh jawale'], ['build volume', '1000 × 1000 × 600 mm'], ['status', 'sold · in use in a research lab']],
-    video: 'cement-3d-printer', page: true },
+    img: 'cement-3d-printer-1.jpg', caption: 'the frame and axes going together, april 2026.',
+    extras: ['cement-3d-printer-2.jpg', 'cement-3d-printer-3.jpg', 'cement-3d-printer-4.jpg'],
+    video: 'cement-3d-printer', badVideo: true, page: true },
 
   { id: 'ball-balancing-bot', year: '2026', title: 'ball balancing bot', line: 'a stewart platform that will not let a ball fall off',
     say: 'a tilting plate that watches a ball and keeps it from rolling off.',
