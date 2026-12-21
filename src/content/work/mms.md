@@ -29,6 +29,16 @@ on ESP-IDF, a 3.5-inch touchscreen for the trainer, and a 3D-printed enclosure I
 SolidWorks. Everything except the trainer works without internet, so access decisions never wait on
 the network.
 
+## The full film
+
+Two and a half minutes, with sound: why shared labs keep their machines locked, then the SessionBox One
+prototype on an oscilloscope. The trainer starts at 0:56. A student asks where the leads go and what Autoset does,
+then switches to Hindi.
+
+<figure class="vid">
+  <video src="/media/projects/mms-full-film.mp4" poster="/media/projects/mms-full-film.jpg" controls playsinline preload="none" aria-label="SessionBox One, the full film, with the trainer answering questions about an oscilloscope"></video>
+</figure>
+
 ## The first version
 
 <figure class="vid">
