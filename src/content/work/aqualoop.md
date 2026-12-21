@@ -48,6 +48,6 @@ alerts** for when the water goes out of spec and nobody is looking at a phone.
 
 ## Where it went
 
-**Second place at the Vishwakarma Awards 2026**, among **1,054 teams**. ₹80,000.
+**Second place in the Intelligent Machines category at the Vishwakarma Awards 2025** (12 finalists from 1,000+ teams). ₹80,000.
 
 Built with KRM Sadiq, Vansh Ruhela, Diksha Jaurker and Kaushal Gangwar.

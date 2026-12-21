@@ -26,8 +26,8 @@ Prof. Abhirup Datta.
 ## Presented at NSSS 2026
 
 This controller is part of the work I presented at the **National Space Science Symposium
-(NSSS 2026)** as an abstract, a poster and an oral talk: *"Distance-Based Localization and
-Vision-Guided Landing for Autonomous Planetary Rotorcraft"* (A. Chavan, S. Kharwandikar,
+(NSSS 2026)** as an abstract, a poster and an oral talk: *"Distance-Based Localization using
+UWB and Vision-Guided Landing for Autonomous Planetary Rotorcraft"* (A. Chavan, S. Kharwandikar,
 H. A. Tanti, A. Datta; STARC Lab, IIT Indore).
 
 It is a UAV for GPS-denied, Mars-like terrain. It works out its position from its distances to

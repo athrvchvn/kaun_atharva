@@ -104,8 +104,8 @@ export const work: Project[] = [
   { id: 'aqualoop', year: '2025–26', title: 'aqualoop', line: 'in-pipe water monitoring and recycling',
     say: 'it sits between two pipes, checks the water going through, and works out what can be reused.',
     body: 'a module that fits between two pipes and powers itself from the water running through it with a micro-hydro turbine. pH, TDS and turbidity sensors produce a live water quality score; at the outlet, diverter valves split used water into a recycling tank or the septic line instead of treating it all as one waste stream.',
-    note: 'team lead, team of five. second place at the vishwakarma awards 2026 (maker bhavan foundation), among 1,054 teams.',
-    facts: [['role', 'team lead'], ['team', 'five'], ['award', '2nd of 1,054 teams · vishwakarma awards 2026']],
+    note: 'team lead, team of five. second place in the intelligent machines category at the vishwakarma awards 2025 (maker bhavan foundation); 12 finalists from 1,000+ teams.',
+    facts: [['role', 'team lead'], ['team', 'five'], ['award', '2nd, intelligent machines · vishwakarma awards 2025']],
     video: 'aqualoop', extras: ['aqualoop-1.jpg', 'aqualoop-2.jpg', 'vishwakarma-award.jpg'], page: true },
 
   { id: 'wind-tunnel', year: 'nov 2025', title: 'low-speed wind tunnel', line: 'with LED-based PIV',
